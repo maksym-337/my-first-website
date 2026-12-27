@@ -1,0 +1,271 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #101114;
+    color: #f5f5f5;
+    font-family: Arial, sans-serif;
+}
+
+.header {
+    max-width: 1150px;
+    margin: auto;
+    padding: 28px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 23px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #4f8cff;
+}
+
+.header-btn {
+    color: white;
+    text-decoration: none;
+    border: 1px solid #35363c;
+    padding: 12px 20px;
+    border-radius: 8px;
+}
+
+.hero {
+    max-width: 1100px;
+    min-height: 570px;
+    margin: auto;
+    padding: 90px 25px;
+    display: grid;
+    grid-template-columns: 1.3fr 0.7fr;
+    align-items: center;
+    gap: 60px;
+}
+
+.tag {
+    color: #4f8cff;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 22px;
+}
+
+h1 {
+    font-size: clamp(42px, 6vw, 66px);
+    line-height: 1.08;
+    margin-bottom: 25px;
+}
+
+h1 span {
+    color: #4f8cff;
+}
+
+.hero-content p,
+.section-heading p {
+    color: #999ba5;
+    line-height: 1.7;
+    max-width: 440px;
+}
+
+.main-btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 16px 25px;
+    border-radius: 8px;
+    background: #3478ed;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.main-btn:hover,
+.submit-btn:hover {
+    background: #2464d0;
+    transform: translateY(-2px);
+}
+
+.hero-card {
+    background: #191b21;
+    border: 1px solid #292c35;
+    border-radius: 16px;
+    padding: 35px;
+}
+
+.card-icon {
+    color: #4f8cff;
+    font-size: 35px;
+    margin-bottom: 25px;
+}
+
+.hero-card h3 {
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.hero-card p {
+    color: #999ba5;
+    line-height: 1.6;
+}
+
+.card-line {
+    height: 1px;
+    background: #343640;
+    margin: 25px 0;
+}
+
+.card-stat {
+    padding: 12px 0;
+    color: #c8c9ce;
+    font-size: 14px;
+}
+
+.card-stat span {
+    color: #4f8cff;
+    margin-right: 15px;
+}
+
+.contact {
+    max-width: 850px;
+    margin: 40px auto 100px;
+    padding: 65px;
+    background: #191b21;
+    border: 1px solid #292c35;
+    border-radius: 18px;
+}
+
+.section-heading {
+    margin-bottom: 35px;
+}
+
+h2 {
+    font-size: 38px;
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.field.full {
+    grid-column: 1 / -1;
+}
+
+label {
+    color: #d7d8df;
+    font-size: 14px;
+}
+
+input {
+    width: 100%;
+    padding: 15px;
+    background: #101114;
+    border: 1px solid #363943;
+    border-radius: 8px;
+    color: #ffffff;
+    font-size: 15px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #4f8cff;
+}
+
+input::placeholder {
+    color: #777b87;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 17px;
+    margin-top: 28px;
+    border: none;
+    border-radius: 8px;
+    background: #3478ed;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.form-message {
+    margin-top: 15px;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.privacy {
+    margin-top: 18px;
+    color: #777b87;
+    font-size: 12px;
+    text-align: center;
+}
+
+footer {
+    max-width: 1100px;
+    margin: auto;
+    padding: 30px 25px;
+    border-top: 1px solid #292c35;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+footer p {
+    color: #777b87;
+    font-size: 13px;
+}
+
+@media (max-width: 700px) {
+    .hero {
+        grid-template-columns: 1fr;
+        padding-top: 55px;
+        gap: 40px;
+    }
+
+    .contact {
+        margin: 20px 15px 60px;
+        padding: 30px 20px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .field.full {
+        grid-column: auto;
+    }
+
+    h2 {
+        font-size: 32px;
+    }
+
+    footer {
+        flex-direction: column;
+        text-align: center;
+    }
+}
